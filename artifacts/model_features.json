@@ -1,0 +1,14 @@
+[
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "dot_count",
+    "hyphen_count",
+    "at_symbol_count",
+    "digit_count",
+    "https_present",
+    "ip_address_in_url",
+    "suspicious_keyword_count",
+    "url_shortener"
+]

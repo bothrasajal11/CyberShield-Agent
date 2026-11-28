@@ -1,0 +1,13 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+logs/
+data/processed/
+artifacts/*
+!artifacts/phishing_model.joblib
+!artifacts/model_features.json
+.ipynb_checkpoints/
+.vscode/
+data/raw/
