@@ -10,11 +10,13 @@ import json
 # API CONFIGURATION
 # ==================================================
 
-API_URL = "http://127.0.0.1:8000/analyze-url"
 
-ALERT_HISTORY_URL = (
-    "http://127.0.0.1:8000/alert-history"
-)
+API_BASE_URL = "https://cybershield-agent-api.onrender.com"
+
+API_URL = f"{API_BASE_URL}/analyze-url"
+
+ALERT_HISTORY_URL = f"{API_BASE_URL}/alert-history"
+
 
 
 # ==================================================
@@ -620,13 +622,13 @@ st.divider()
 st.header("📈 Security Analytics")
 
 try:
+ analytics_response = requests.get(
+    ALERT_HISTORY_URL,
+    timeout=30
+)
+  
 
-    analytics_response = requests.get(
-        "http://127.0.0.1:8000/alert-history",
-        timeout=30
-    )
-
-    if analytics_response.status_code == 200:
+if analytics_response.status_code == 200:
 
         analytics_data = analytics_response.json()
 
