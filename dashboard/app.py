@@ -620,15 +620,14 @@ except Exception as error:
 st.divider()
 
 st.header("📈 Security Analytics")
-
 try:
- analytics_response = requests.get(
-    ALERT_HISTORY_URL,
-    timeout=30
-)
-  
+    analytics_response = requests.get(
+        ALERT_HISTORY_URL,
+        timeout=30
+    )
 
-if analytics_response.status_code == 200:
+    if analytics_response.status_code == 200:
+        # Your analytics code goes here
 
         analytics_data = analytics_response.json()
 
